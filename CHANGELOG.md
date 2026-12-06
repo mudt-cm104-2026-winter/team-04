@@ -13,6 +13,7 @@
 - Mood now resets to happy on a win and goes to furious on a loss; during the game it never drops after a right answer (#48)
 - Restyle the page: bigger title, square full-width buttons matching the question box, new button colours (#52)
 - Specified use of AI Claude in README file (#60)
+- Add a Dockerfile, so the app runs in a container as a non-root user (#66)
 <!-- Every pull request adds one line at the top of "Unreleased":
 - what changed, in one sentence (#<pull request number>)
 Example:
