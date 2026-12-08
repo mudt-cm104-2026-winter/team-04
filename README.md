@@ -20,7 +20,7 @@ The game runs in the browser. It is built with Python (FastAPI) and HTML templat
 Start the app from the image on Docker Hub:
 
 ```bash
-docker run -d --name things -p 8080:8000 <dockerhub-user>/team-04:v1
+docker run -d --name things -p 8080:8000 daitaii/team-04:v1
 ```
 
 Then open http://localhost:8080.
