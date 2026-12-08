@@ -15,6 +15,31 @@ The game runs in the browser. It is built with Python (FastAPI) and HTML templat
 
 ## How to run it
 
+### With Docker
+
+Start the app from the image on Docker Hub:
+
+```bash
+docker run -d --name things -p 8080:8000 <dockerhub-user>/team-04:v1
+```
+
+Then open http://localhost:8080.
+
+Or build the image yourself, in the repository folder:
+
+```bash
+docker build -t things:dev .
+docker run -d --name things -p 8080:8000 things:dev
+```
+
+To stop and remove the container:
+
+```bash
+docker rm -f things
+```
+
+### Without Docker
+
 You need Python 3.10 or newer.
 
 ```bash
