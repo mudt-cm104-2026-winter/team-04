@@ -103,8 +103,19 @@ def _save():
 
 
 def _load():
-    global _order, _position, _options, _correct, _treats, _wrong, _streak
-    global _helps_left, _removed_option, _message, _game_over, _ending
+    global \
+        _order, \
+        _position, \
+        _options, \
+        _correct, \
+        _treats, \
+        _wrong, \
+        _streak, \
+        _helps_left, \
+        _removed_option, \
+        _message, \
+        _game_over, \
+        _ending
 
     entries = all_entries()
     if not entries:
