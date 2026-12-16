@@ -15,6 +15,7 @@
 - Specified use of AI Claude in README file (#60)
 - Add a Dockerfile, so the app runs in a container as a non-root user (#66)
 - Add docs/container.md and the Docker instructions to the README (#68)
+- The game is now saved in a Postgres database, and compose.yaml starts the app and the database together (#73)
 <!-- Every pull request adds one line at the top of "Unreleased":
 - what changed, in one sentence (#<pull request number>)
 Example:
